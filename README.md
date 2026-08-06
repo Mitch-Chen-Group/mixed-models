@@ -32,12 +32,12 @@ pip install tabpfn
 pip install openpyxl
 ```
 
-4. Update tabpfn_for_binary_classification_owndata.py with filepath and outcome column
+4. Update tabpfn_binary_owndata.py with filepath and outcome column
 
 5. Run the TabPFN classification script:
 
 ```bash
-python tabpfn_for_binary_classification_owndata.py
+python tabpfn_binary_owndata.py
 ```
 
 M Chen 2026.08.06
